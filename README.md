@@ -6,9 +6,6 @@ Gatekeeper decides requests for European Health Data Space (EHDS) data in second
 
 https://github.com/user-attachments/assets/3d455eac-0be8-4f27-aa7f-fd80bca813c4
 
-
-**Live demo:** https://85.217.173.14.sslip.io (synthetic data only). Use the workspace switcher at the top left for the applicant or access-body view, and the language switch for English or German.
-
 Built for Track 3 of the hackathon. The original track brief is in [docs/TRACK.md](docs/TRACK.md).
 
 ## The problem
